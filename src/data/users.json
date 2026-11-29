@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Divya Bhagat",
+    "email": "divya@agri.com",
+    "password": "divya123",
+    "role": "Admin"
+  },
+  {
+    "id": 2,
+    "name": "Farmer Demo",
+    "email": "farmer@agri.com",
+    "password": "farmer123",
+    "role": "Farmer"
+  },
+  {
+    "id": 3,
+    "name": "Researcher",
+    "email": "research@agri.com",
+    "password": "research123",
+    "role": "Researcher"
+  }
+]
